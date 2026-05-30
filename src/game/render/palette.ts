@@ -1,0 +1,21 @@
+export const palette = {
+  ink: 0x141318,
+  cream: 0xf7eed6,
+  skyTop: 0xa9c7c7,
+  skyHorizon: 0xd8b5ad,
+  mountainBack: 0x477b29,
+  mountainFront: 0x235f12,
+  road: 0x575348,
+  roadDark: 0x3f3c36,
+  lane: 0xf0ede1,
+  shoulder: 0xd1b8b8,
+  guardrail: 0xb7aeb3,
+  dashboard: 0x55515c,
+  dashboardDark: 0x303240,
+  wheel: 0x61706c,
+  teal: 0x0f8586,
+  warning: 0xe04f3d,
+  good: 0x4ea35d,
+  yellow: 0xf5d766,
+  glass: 0xcde4e7
+} as const;
